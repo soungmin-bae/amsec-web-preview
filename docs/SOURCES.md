@@ -34,3 +34,7 @@ The four Japanese paragraphs in data/home.json long were supplied verbatim by th
 ## Owner-supplied header artwork (2026-12-16)
 
 The owner explicitly requested replacing the header university mark with their supplied 2.jpg (711 × 165), stored unchanged as assets/images/tokai-gifu-logo.jpg, and placing their supplied 1.png diamond anvil schematic (765 × 765, with alpha) near the laboratory identity, stored unchanged as assets/images/diamond-anvil.png. Neither image was generated, cropped or retouched. The earlier university SVG remains archived unchanged. The new source originals are user-provided; this records provenance and the requested preview use, not a claim of ownership of third-party branding.
+
+## Faculty telephone extensions (2026-12-16)
+
+The owner supplied the current extensions and requested publication: Shigeo Sasaki 2679, Masafumi Sakata 2676 (from recent email signatures according to the owner), and Soungmin Bae 2677 (owner's own extension). Sasaki's 058-293-2679 also appears in an older official Gifu faculty recruitment notice: https://www.eng.gifu-u.ac.jp/denkidenshi-jyouhou/77796a871480b79625cb07fb44ab1407.pdf . That notice has a 2017 deadline, so it corroborates the number historically; it is not a fresh directory. No public-web corroboration was found for Sakata 2676. Publish the supplied values as extensions only; do not infer complete external telephone numbers.
