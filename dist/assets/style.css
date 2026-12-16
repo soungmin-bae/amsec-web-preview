@@ -6,7 +6,7 @@ html[lang=ja] .hero h1{font-size:clamp(2rem,3.5vw,2.8rem);line-break:strict;word
 /* Consistent portrait frame for all faculty members; retain the supplied image composition. */
 .entry.faculty figure img{width:155px;height:220px;max-width:100%;max-height:none;object-fit:contain;background:#fff;border-radius:6px}
 @media(max-width:720px){.entry.faculty figure img{width:155px;height:220px;max-width:100%}}
-/* University masthead: official SVG is kept intact, independent of editable lab text. */
+/* University masthead: owner-supplied institution mark, independent of editable lab text. */
 .mast .identity-header{display:grid;grid-template-columns:224px minmax(0,1fr) auto;column-gap:30px;row-gap:0;align-items:center;padding-top:22px;padding-bottom:0;min-height:0}
 .university-mark{display:block;padding:10px 9px;line-height:0}.university-mark img{width:206px;height:auto;display:block}
 .lab-identity{display:block;color:var(--ink);text-decoration:none;border-left:1px solid var(--line);padding:2px 0 2px 22px;min-width:0;line-height:1.5}
@@ -47,3 +47,26 @@ html[lang=ja] .hero h1{font-size:clamp(2rem,3.5vw,2.8rem);line-break:strict;word
 
 .lab-expansion{display:block;margin-top:5px;font-size:.82rem;line-height:1.5;font-weight:550;letter-spacing:0;color:#485057;overflow-wrap:normal}
 @media(max-width:720px){.lab-expansion{font-size:.75rem;line-height:1.6;margin-top:4px}}
+
+/* Owner-supplied institution mark and diamond anvil artwork, kept at original aspect ratios. */
+.mast .identity-header{grid-template-columns:300px minmax(0,1fr) auto;column-gap:24px}
+.university-mark{padding:12px 0}.university-mark img{width:100%;max-width:300px;height:auto}
+.lab-identity{display:grid;grid-template-columns:minmax(0,1fr) 80px;column-gap:14px;align-items:center}
+.affiliation-link{grid-column:1;grid-row:1}
+.lab-symbol{grid-column:2;grid-row:1/3;width:80px;height:auto;align-self:center}
+.lab-identity .lab-name{grid-column:1;grid-row:2}
+@media(min-width:721px) and (max-width:1060px){
+ .mast .identity-header{grid-template-columns:240px minmax(0,1fr) auto;column-gap:16px}
+ .lab-identity{padding-left:16px;grid-template-columns:minmax(0,1fr) 64px;column-gap:10px}
+ .lab-symbol{width:64px}
+}
+@media(max-width:720px){
+ .mast .identity-header{grid-template-columns:minmax(0,1fr);gap:0;padding-top:10px}
+ .university-mark{grid-column:1;grid-row:1;max-width:340px;width:100%;padding:9px 4px;margin:0 auto 8px}
+ .university-mark img{width:100%;max-width:none}
+ .lab-identity{grid-column:1;grid-row:2;grid-template-columns:minmax(0,1fr) 64px;padding:12px 0 8px;column-gap:10px}
+ .lab-symbol{grid-column:2;grid-row:1;width:64px}
+ .lab-identity .lab-name{grid-column:1/-1;grid-row:2}
+ .header-controls{grid-column:1;grid-row:3;width:100%;justify-content:space-between;padding:0 0 4px}
+ .identity-header .nav{grid-column:1;grid-row:4}
+}

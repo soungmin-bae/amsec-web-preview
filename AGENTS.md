@@ -12,7 +12,7 @@
 ## Content and sources
 - No fabricated events, publications, awards, names, affiliations, technical specifications, figures or photographs. Use primary sources and record links/provenance. For news require a date, Japanese and English titles, and an actual source in data/news.json.
 - Use official site https://www1.gifu-u.ac.jp/~amsec/ and the verified source notes in docs/. Preserve original equipment images and descriptions. The new electride figure came from the author's own research introduction presentation, not an unrelated paper. Do not replace it with generated imagery. No artificial experimental/academic images.
-- Keep original bilingual Gifu University SVG unchanged. Keep lab identity text separate and its white background/spacing intact.
+- The owner requested the supplied Tokai National Higher Education and Research System / Gifu University JPG logo and diamond anvil PNG in the header (2026-12-16). Preserve both images unchanged and their aspect ratios. Keep the previous bilingual university SVG archived unchanged. Keep lab identity text separate and retain a white background and spacing.
 - Keep Japanese and English versions paired; name format in Japanese is kanji + katakana for Bae, English name only in English. Faculty section is 教員 / Faculty Members; avoid a special career history or keyword section for Bae alone.
 - Preserve faculty link labels and Google Scholar. The publications page must link to all faculty researchmap profiles equally; the owner requested removal of the Bae-only selected paper list. Do not add individual publication lists unless requested.
 - Maintain scientific nuance and exact references; do not rewrite the research into marketing copy or invent application examples.

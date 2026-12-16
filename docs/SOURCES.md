@@ -30,3 +30,7 @@ Gifu University's research activities page (https://www.gifu-u.ac.jp/research/ac
 ## Laboratory introduction update (2026-12-16)
 
 The four Japanese paragraphs in data/home.json long were supplied verbatim by the owner in the website maintenance chat. The paired English text translates that supplied description, including first-principles calculations, materials informatics and combined experimental/computational research. Blank lines separate the four rendered paragraphs.
+
+## Owner-supplied header artwork (2026-12-16)
+
+The owner explicitly requested replacing the header university mark with their supplied 2.jpg (711 × 165), stored unchanged as assets/images/tokai-gifu-logo.jpg, and placing their supplied 1.png diamond anvil schematic (765 × 765, with alpha) near the laboratory identity, stored unchanged as assets/images/diamond-anvil.png. Neither image was generated, cropped or retouched. The earlier university SVG remains archived unchanged. The new source originals are user-provided; this records provenance and the requested preview use, not a claim of ownership of third-party branding.
