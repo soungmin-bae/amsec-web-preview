@@ -85,3 +85,5 @@ Actions → Deploy AMSEC preview → Run workflow로 수동 배포할 수도 있
 사용자 요청에 따라 연구업적 페이지는 세 교원을 동일한 형식으로 소개하고 각 researchmap으로 연결한다.
 개별 논문 목록은 사이트에 게재하지 않는다. `data/publications.json`에서 안내 문구와 링크·출처를 관리하며,
 `faculty_index`는 `data/faculty.json`의 교원 순서(0부터)를 가리킨다. 교원 순서를 바꾸면 함께 확인한다.
+
+연구업적의 추가 링크는 `data/publications.json` 각 교원의 `links` 배열에서 일본어·영어 label, url, source로 관리한다. 기후대 교원 소개는 별도 업적 데이터베이스로 표기하지 않는다.

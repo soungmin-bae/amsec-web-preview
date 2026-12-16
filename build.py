@@ -83,7 +83,9 @@ def publications(l):
     for profile in publication_data['profiles']:
         person=faculty_data[profile['faculty_index']]
         url=profile['url']+f'?lang={LANGS[l]}'
-        body=f'<p class="role">{escape(person["role"][LANGS[l]])}</p><div class="profile-links"><a href="{escape(url,quote=True)}">researchmap</a></div>'
+        links=f'<a href="{escape(url,quote=True)}">researchmap</a>'
+        links+=''.join(f'<a href="{escape(link["url"],quote=True)}">{escape(link["label"][LANGS[l]])}</a>' for link in profile.get('links',[]))
+        body=f'<p class="role">{escape(person["role"][LANGS[l]])}</p><div class="profile-links">{links}</div>'
         rows.append(entry(person['name'][LANGS[l]],body,l))
     intro=paras(escape(publication_data['intro'][LANGS[l]]))
     return title('publications',l)+f'<div class="wrap main"><div class="intro">{intro}</div><div class="entries">{"".join(rows)}</div></div>'
