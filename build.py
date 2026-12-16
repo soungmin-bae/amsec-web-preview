@@ -1,6 +1,7 @@
 from pathlib import Path
 from html import escape
 import json
+import hashlib
 import shutil
 ROOT=Path(__file__).resolve().parent
 D=ROOT/'dist'
@@ -18,6 +19,7 @@ EN=[x['title']['en'] for x in site_data['pages']]
 NAME=B2(site_data['name'])
 UNI=B2(site_data['affiliation'])
 AMSEC=site_data['amsec']
+STYLE_VERSION=hashlib.sha256((ROOT/'assets/style.css').read_bytes()).hexdigest()[:10]
 def B(ja,en):return [ja,en]
 def im(file,alt,lang,full=None,caption=None):
     prefix='../' if lang else ''
@@ -35,7 +37,7 @@ def layout(page,body,l):
     root='../' if l else ''
     nav=''.join(f'<a href="{p}.html" class="{"active" if p==page else ""}"'+(' aria-current="page"' if p==page else '')+f'>{(JP if l==0 else EN)[i]}</a>' for i,p in enumerate(PAGES))
     lang=f'<a href="{root}{page}.html" class="{"active" if not l else ""}" hreflang="ja">JP</a><span>/</span><a href="{root}en/{page}.html" class="{"active" if l else ""}" hreflang="en">EN</a>'
-    return f'''<!doctype html><html lang="{"en" if l else "ja"}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{(JP if not l else EN)[PAGES.index(page)]} | {NAME[l]} — AMSEC</title><meta name="description" content="{NAME[l]} — {AMSEC}"><link rel="stylesheet" href="{root}assets/style.css"></head><body><a class="skip" href="#main">{"Skip to content" if l else "本文へスキップ"}</a><header class="mast"><div class="wrap head identity-header"><a class="university-mark" href="https://www.gifu-u.ac.jp/{"en/" if l else ""}" aria-label="{"Gifu University official website" if l else "岐阜大学公式サイト"}"><img src="{root}assets/images/gifu-university-logo.svg" alt="岐阜大学 / GIFU UNIVERSITY" width="200" height="48"></a><a class="lab-identity" href="index.html"><span class="affiliation-line">{B("工学部","Faculty of Engineering")[l]}</span><span class="affiliation-dept">{B("電気電子・情報工学科","Department of Electrical, Electronic and Computer Engineering")[l]}</span><span class="affiliation-course">{B("電気電子コース","Electrical and Electronic Course")[l]}</span><span class="lab-name">{NAME[l]} <span class="lab-amsec">AMSEC</span></span></a><div class="header-controls"><div class="language">{lang}</div><button class="menu" aria-expanded="false" aria-controls="navigation">{"Menu" if l else "メニュー"}</button></div><nav id="navigation" class="nav" aria-label="{"Main navigation" if l else "メインナビゲーション"}">{nav}</nav></div></header><main id="main">{body}</main><footer class="foot"><div class="wrap"><div><strong>{NAME[l]}</strong><br>{UNI[l]}<br>{'1-1 Yanagido, Gifu 801-1193, Japan' if l else '〒801-1193 岐阜県岐阜市柳戸1番1号'}</div><div><a href="access.html">{EN[-1] if l else JP[-1]}</a><br>© 2026 Sasaki–Sakata–Bae Laboratory, Gifu University</div></div></footer><script src="{root}assets/app.js" defer></script></body></html>'''
+    return f'''<!doctype html><html lang="{"en" if l else "ja"}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{(JP if not l else EN)[PAGES.index(page)]} | {NAME[l]} — AMSEC</title><meta name="description" content="{NAME[l]} — {AMSEC}"><link rel="stylesheet" href="{root}assets/style.css?v={STYLE_VERSION}"></head><body><a class="skip" href="#main">{"Skip to content" if l else "本文へスキップ"}</a><header class="mast"><div class="wrap head identity-header"><a class="university-mark" href="https://www.gifu-u.ac.jp/{"en/" if l else ""}" aria-label="{"Gifu University official website" if l else "岐阜大学公式サイト"}"><img src="{root}assets/images/gifu-university-logo.svg" alt="岐阜大学 / GIFU UNIVERSITY" width="200" height="48"></a><a class="lab-identity" href="index.html"><span class="affiliation-line">{B("工学部","Faculty of Engineering")[l]}</span><span class="affiliation-dept">{B("電気電子・情報工学科","Department of Electrical, Electronic and Computer Engineering")[l]}</span><span class="affiliation-course">{B("電気電子コース","Electrical and Electronic Course")[l]}</span><span class="lab-name">{NAME[l]} <span class="lab-amsec">AMSEC</span></span></a><div class="header-controls"><div class="language">{lang}</div><button class="menu" aria-expanded="false" aria-controls="navigation">{"Menu" if l else "メニュー"}</button></div><nav id="navigation" class="nav" aria-label="{"Main navigation" if l else "メインナビゲーション"}">{nav}</nav></div></header><main id="main">{body}</main><footer class="foot"><div class="wrap"><div><strong>{NAME[l]}</strong><br>{UNI[l]}<br>{'1-1 Yanagido, Gifu 801-1193, Japan' if l else '〒801-1193 岐阜県岐阜市柳戸1番1号'}</div><div><a href="access.html">{EN[-1] if l else JP[-1]}</a><br>© 2026 Sasaki–Sakata–Bae Laboratory, Gifu University</div></div></footer><script src="{root}assets/app.js" defer></script></body></html>'''
 home_intro=B2(home_data['intro'])
 home_extra=B2(home_data['extra'])
 home_long=B2(home_data['long'])

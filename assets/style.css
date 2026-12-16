@@ -12,7 +12,7 @@ html[lang=ja] .hero h1{font-size:clamp(2rem,3.5vw,2.8rem);line-break:strict;word
 .lab-identity{display:block;color:var(--ink);text-decoration:none;border-left:1px solid var(--line);padding:2px 0 2px 22px;min-width:0;line-height:1.5}
 .lab-identity .affiliation-line,.lab-identity .affiliation-dept,.lab-identity .affiliation-course{display:block;font-size:.86rem;font-weight:550;line-height:1.55;color:#485057;overflow-wrap:anywhere}
 .lab-identity .lab-name{display:block;font-weight:760;font-size:1.4rem;line-height:1.45;color:var(--ink);margin-top:6px;letter-spacing:-.025em;overflow-wrap:break-word}
-.lab-amsec{font-size:.8rem;letter-spacing:.065em;color:var(--orange);font-weight:800;white-space:nowrap;margin-left:7px}
+.lab-amsec{display:inline-block;font-size:1.25rem;letter-spacing:.065em;color:var(--orange);font-weight:800;white-space:nowrap;margin-left:7px}
 .header-controls{display:flex;align-items:center;justify-content:flex-end;gap:8px;align-self:start;padding-top:7px}
 .identity-header .language a{min-height:32px;display:inline-flex;align-items:center;justify-content:center}
 .identity-header .nav{grid-column:1/-1;order:0;width:100%;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:flex-start;gap:30px;margin-top:18px}
@@ -35,7 +35,7 @@ html[lang=ja] .hero h1{font-size:clamp(2rem,3.5vw,2.8rem);line-break:strict;word
  .lab-identity{grid-column:1/-1;grid-row:2;padding:9px 0 13px;border-left:0;border-top:1px solid var(--line);line-height:1.6}
  .lab-identity .affiliation-line,.lab-identity .affiliation-dept,.lab-identity .affiliation-course{font-size:.85rem;line-height:1.6}
  .lab-identity .lab-name{font-size:1.2rem;line-height:1.55;margin-top:4px}
- .lab-amsec{font-size:.72rem}
+ .lab-amsec{font-size:1.05rem}
  .identity-header .nav{grid-column:1/-1;grid-row:3;display:none;margin-top:0;gap:0;align-items:stretch;flex-direction:column}
  .identity-header .nav.open{display:flex}
  .identity-header .nav a{padding:11px 2px;min-height:44px;border-bottom:1px solid var(--line)}
