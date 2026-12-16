@@ -19,7 +19,7 @@ Open http://localhost:8000/ . The Japanese pages are in the root; English pages 
 | data/faculty.json | Faculty names, positions, descriptions, portraits, links |
 | data/research.json | Research overview, topic text, home cards, image filenames and captions |
 | data/equipment.json | Equipment descriptions, image filenames, full-size photos, captions |
-| data/publications.json | Selected publication list and researchmap identifiers |
+| data/publications.json | Faculty research-output profile links and verified sources |
 | data/home.json | Home-page introduction |
 | data/site.json | Lab names, site affiliation and navigation labels |
 | data/access.json | Address, office and laboratory information |
@@ -79,3 +79,9 @@ Actions → Deploy AMSEC preview → Run workflow로 수동 배포할 수도 있
 원본 출처는 `docs/SOURCES.md`를 따른다. 이번 공개 미리보기 승인은 학교 공식 홈페이지의 최종 승인을 뜻하지 않는다.
 이 저장소에는 일괄 MIT 라이선스를 부여하지 않는다. 대학 로고, 사진, 연구 그림 및 제3자 자료의
 권리는 각 권리자에게 있으며 원래 출처를 유지한다. 비공개 자료나 인증 정보를 추가하지 않는다.
+
+## 연구업적 링크 운영 (2026-12-16)
+
+사용자 요청에 따라 연구업적 페이지는 세 교원을 동일한 형식으로 소개하고 각 researchmap으로 연결한다.
+개별 논문 목록은 사이트에 게재하지 않는다. `data/publications.json`에서 안내 문구와 링크·출처를 관리하며,
+`faculty_index`는 `data/faculty.json`의 교원 순서(0부터)를 가리킨다. 교원 순서를 바꾸면 함께 확인한다.

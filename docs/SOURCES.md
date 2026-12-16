@@ -18,3 +18,7 @@ All three items are inherited from https://www1.gifu-u.ac.jp/~amsec/ .
 - Bae publications: https://researchmap.jp/soungminbae/published_papers
 - Google Scholar: https://scholar.google.com/citations?user=RKXiXSAAAAAJ
 - See ORIGINAL_NOTES.md for earlier review uncertainties. Verify links, technical claims and public asset rights before production. The source PowerPoint itself is not included; only the published-site figure is included.
+
+## Faculty research-output links (2026-12-16)
+
+The publications page now links equally to all three faculty profiles instead of listing Bae-selected papers. Gifu University's official faculty-output directory (https://www.gifu-u.ac.jp/about/information/teaching/results.html) links Shigeo Sasaki to https://researchmap.jp/read0010779, Masafumi Sakata to https://researchmap.jp/ms2255 and Soungmin Bae to https://researchmap.jp/soungminbae. These are the source URLs for data/publications.json. Earlier notes about the selected-paper list describe the original handover, not the current page.

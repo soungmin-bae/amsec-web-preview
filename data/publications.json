@@ -1,65 +1,23 @@
-[
-  {
-    "title": "Thermally Robust Room-Temperature Interlayer Excitons in a Hybrid van der Waals Heterostructure",
-    "authors": "Seoyeon Ko, Hyeon Jun Jeong, Soungmin Bae, Jieun Jo, Chan Kwon, Hayoung Ko, Dong Hyeon Kim, Hyunjung Shin, Mun Seok Jeong, Seokhyun Yoon",
-    "journal": "Advanced Functional Materials, 2026",
-    "researchmap_id": "55447697",
-    "researchmap_owner": "soungminbae"
+{
+  "intro": {
+    "ja": "各教員の論文・研究業績は，以下のresearchmapをご覧ください．",
+    "en": "Please visit each faculty member’s researchmap profile for publications and research outputs."
   },
-  {
-    "title": "Substrate-Mediated Persistent Photodoping in WSe₂/hBN Field-Effect Transistors Enabled by Defect States in SiO₂",
-    "authors": "Sung-Ha Kim, Seong-Yeon Lee, Tae-Jeong Kim, Beomkyu Shin, Young-Jun Yu, Kenji Watanabe, Takashi Taniguchi, Soungmin Bae, Ki Ju Yee",
-    "journal": "ACS Applied Materials & Interfaces, 2026",
-    "researchmap_id": "54571326",
-    "researchmap_owner": "soungminbae"
-  },
-  {
-    "title": "Koopmans-compliant density functional framework for polaron self-trapping in titanate oxides",
-    "authors": "Soungmin Bae, Yu Kumagai",
-    "journal": "npj Computational Materials 12(1), 2026",
-    "researchmap_id": "54434299",
-    "researchmap_owner": "soungminbae"
-  },
-  {
-    "title": "Machine-Learning Prediction of Charged-Defect Formation Energies from Crystal Structures",
-    "authors": "Shin Kiyohara, Chisa Shibui, Soungmin Bae, Yu Kumagai",
-    "journal": "Physical Review Letters 135(24), 2025",
-    "researchmap_id": "52753921",
-    "researchmap_owner": "soungminbae"
-  },
-  {
-    "title": "Misrepresentation of thermal stability across different oxidation states of copper compounds by SCAN meta-GGA functionals",
-    "authors": "Soungmin Bae, Noriyuki Egawa, Hannes Raebiger",
-    "journal": "Scientific Reports 15(1), 2025",
-    "researchmap_id": "50145548",
-    "researchmap_owner": "soungminbae"
-  },
-  {
-    "title": "Universal Polaronic Behavior in Elemental Doping of MoS₂ from First-Principles",
-    "authors": "Soungmin Bae, Ibuki Miyamoto, Shin Kiyohara, Yu Kumagai",
-    "journal": "ACS Nano, 2024",
-    "researchmap_id": "48597165",
-    "researchmap_owner": "soungminbae"
-  },
-  {
-    "title": "Full phonon dispersion along the stacking direction in nanoscale van der Waals materials by picosecond acoustics",
-    "authors": "Seong-Yeon Lee, Soungmin Bae, Seonyeong Kim, Suyong Jung, Kenji Watanabe, Takashi Taniguchi, Hannes Raebiger, Ki-Ju Yee",
-    "journal": "npj 2D Materials and Applications 8(1), 2024",
-    "researchmap_id": "46973834",
-    "researchmap_owner": "soungminbae"
-  },
-  {
-    "title": "Localized coherent phonon generation in monolayer MoSe₂ from ultrafast exciton trapping at shallow traps",
-    "authors": "Soungmin Bae, Tae Young Jeong, Hannes Raebiger, Ki-Ju Yee, Yong-Hoon Kim",
-    "journal": "Nanoscale Horizons 8(9), 1282–1287, 2023",
-    "researchmap_id": "45854128",
-    "researchmap_owner": "soungminbae"
-  },
-  {
-    "title": "K-point longitudinal acoustic phonons are responsible for ultrafast intervalley scattering in monolayer MoSe₂",
-    "authors": "Soungmin Bae et al.",
-    "journal": "Nature Communications, 2022",
-    "researchmap_id": "45852093",
-    "researchmap_owner": "soungminbae"
-  }
-]
+  "profiles": [
+    {
+      "faculty_index": 0,
+      "url": "https://researchmap.jp/read0010779",
+      "source": "https://www.gifu-u.ac.jp/about/information/teaching/results.html"
+    },
+    {
+      "faculty_index": 1,
+      "url": "https://researchmap.jp/ms2255",
+      "source": "https://www.gifu-u.ac.jp/about/information/teaching/results.html"
+    },
+    {
+      "faculty_index": 2,
+      "url": "https://researchmap.jp/soungminbae",
+      "source": "https://www.gifu-u.ac.jp/about/information/teaching/results.html"
+    }
+  ]
+}

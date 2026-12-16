@@ -14,7 +14,7 @@
 - Use official site https://www1.gifu-u.ac.jp/~amsec/ and the verified source notes in docs/. Preserve original equipment images and descriptions. The new electride figure came from the author's own research introduction presentation, not an unrelated paper. Do not replace it with generated imagery. No artificial experimental/academic images.
 - Keep original bilingual Gifu University SVG unchanged. Keep lab identity text separate and its white background/spacing intact.
 - Keep Japanese and English versions paired; name format in Japanese is kanji + katakana for Bae, English name only in English. Faculty section is 教員 / Faculty Members; avoid a special career history or keyword section for Bae alone.
-- Preserve faculty link labels and Google Scholar. Do not assume the selected Bae papers are the full lab bibliography; add verified papers for all faculty as requested.
+- Preserve faculty link labels and Google Scholar. The publications page must link to all faculty researchmap profiles equally; the owner requested removal of the Bae-only selected paper list. Do not add individual publication lists unless requested.
 - Maintain scientific nuance and exact references; do not rewrite the research into marketing copy or invent application examples.
 - Review outstanding pre-publication issues in docs/ORIGINAL_NOTES.md before final release.
 - Maintain keyboard access, menu behavior, alt text, readable contrast, and responsive JP/EN display. Test desktop and 320/390px phone-sized viewport.

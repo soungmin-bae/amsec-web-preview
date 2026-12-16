@@ -78,10 +78,15 @@ def faculty(l):
         rows.append(f'<article class="entry faculty">'+im(f,n[l],l)+f'<div>{body}</div></article>')
     return title('staff',l)+f'<div class="wrap main"><div class="entries">{"".join(rows)}</div></div>'
 publication_data=read_data('publications')
-papers=[(x['title'],x['authors'],x['journal'],x['researchmap_id']) for x in publication_data]
 def publications(l):
-    papers_html=''.join(f'<article class="paper"><h3><a href="https://researchmap.jp/{owner}/published_papers/{pid}?lang={"en" if l else "ja"}">{escape(t)}</a></h3><p>{escape(a)}</p><p class="journal">{escape(j)}</p></article>' for (t,a,j,pid),owner in zip(papers,(x['researchmap_owner'] for x in publication_data)))
-    return title('publications',l)+f'<div class="wrap main"><div class="intro"><h2>{B("教員の研究業績","Faculty research outputs")[l]}</h2><p>{B("教員の研究業績はresearchmapからもご覧いただけます．","Faculty research outputs are also available through researchmap.")[l]}</p><div class="profile-links"><a href="https://researchmap.jp/ms2255?lang={"en" if l else "ja"}">{profiles[1][0][l]} — researchmap</a><a href="https://researchmap.jp/soungminbae/published_papers?lang={"en" if l else "ja"}">{profiles[2][0][l]} — researchmap</a></div></div><div class="intro"><h2>{B("裵 星旻：主な論文","Soungmin Bae: Selected publications")[l]}</h2>{papers_html}<p><a href="https://researchmap.jp/soungminbae/published_papers?lang={"en" if l else "ja"}">{B("論文一覧（researchmap）","All publications on researchmap")[l]}</a></p></div></div>'
+    rows=[]
+    for profile in publication_data['profiles']:
+        person=faculty_data[profile['faculty_index']]
+        url=profile['url']+f'?lang={LANGS[l]}'
+        body=f'<p class="role">{escape(person["role"][LANGS[l]])}</p><div class="profile-links"><a href="{escape(url,quote=True)}">researchmap</a></div>'
+        rows.append(entry(person['name'][LANGS[l]],body,l))
+    intro=paras(escape(publication_data['intro'][LANGS[l]]))
+    return title('publications',l)+f'<div class="wrap main"><div class="intro">{intro}</div><div class="entries">{"".join(rows)}</div></div>'
 def access(l):
     rows=[(B('所属','Affiliation'),UNI[l])]+[(B2(x['label']),x['value'][LANGS[l]]) for x in read_data('access')]
     table='<table class="access-table">'+''.join(f'<tr><th scope="row">{t[l]}</th><td>{b}</td></tr>' for t,b in rows)+'</table>'
