@@ -53,7 +53,7 @@ def home(l):
         desc=research_data['topics'][i]['card_description'][LANGS[l]]
         cards.append(f'<article class="research-card {"" if f else "theme"}">{image}<div class="body"><h3>{topics[l][i]}</h3><p>{desc}</p><a href="research.html#topic{i+1}">{B("研究内容","Research")[l]}</a></div></article>')
     ns='<div class="news">'+''.join(f'<div class="news-row"><time class="date">{d}</time><span>{n[l]}</span></div>' for d,n in news)+'</div>'
-    return hero+section(B('研究内容','Research')[l],'<div class="cols">'+''.join(cards)+'</div>','Research' if not l else '')+section(B('新着情報','News')[l],ns,'News' if not l else '')+section(B('研究室について','About the laboratory')[l],f'<div class="intro">{paras(home_long[l])}</div>')
+    return hero+section(B('研究内容','Research')[l],'<div class="cols">'+''.join(cards)+'</div>','Research' if not l else '')+section(B('新着情報','News')[l],ns,'News' if not l else '')+section(B('研究室について','About the laboratory')[l],f'<div class="intro">{paras(*home_long[l].split(chr(10)+chr(10)))}</div>')
 def research_page(l):
     overview=B2(research_data['overview'])
     ex=B2(research_data['computational_detail'])

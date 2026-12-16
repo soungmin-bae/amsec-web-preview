@@ -26,3 +26,7 @@ The publications page now links equally to all three faculty profiles instead of
 ## Additional faculty links (2026-12-16)
 
 Gifu University's research activities page (https://www.gifu-u.ac.jp/research/activities/) points its researcher information link to https://www.gifu-u.ac.jp/about/information/teaching/results.html, which states that outputs are published through researchmap. No separate current university-hosted researcher-output database was identified. Keep researchmap and add accurately labeled official faculty introduction links for Sasaki (https://www.eng.gifu-u.ac.jp/denkidenshi/staff/SASAKI-Shigeo.html) and Sakata (https://www.eng.gifu-u.ac.jp/denkidenshi/staff/SAKATA-Masafumi.html). Both official pages were checked for identity. Bae's Google Scholar URL is reused unchanged from the owner-supplied faculty data: https://scholar.google.com/citations?user=RKXiXSAAAAAJ .
+
+## Laboratory introduction update (2026-12-16)
+
+The four Japanese paragraphs in data/home.json long were supplied verbatim by the owner in the website maintenance chat. The paired English text translates that supplied description, including first-principles calculations, materials informatics and combined experimental/computational research. Blank lines separate the four rendered paragraphs.
