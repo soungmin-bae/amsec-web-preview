@@ -1,0 +1,14 @@
+{
+  "intro": {
+    "ja": "当研究室は「高圧力」を用いた電子物性および構造に関する研究を通じて，新たな機能性電子材料・エネルギー材料の開拓を目指しています．",
+    "en": "Our laboratory investigates electronic properties and structures under high pressure to develop new functional electronic and energy materials."
+  },
+  "extra": {
+    "ja": "実験と密度汎関数理論に基づく第一原理計算を通じて，物質の性質が原子・電子レベルでどのように発現するかを探究しています．",
+    "en": "Combining experiments and first-principles calculations based on density functional theory, we investigate how material properties emerge at the atomic and electronic levels."
+  },
+  "long": {
+    "ja": "未来の電気電子機器や持続可能な社会を目指す上では，絶縁体～半導体～導体にわたって様々な分野の物性研究が必要です．当研究室では，MRIやリニアモーターカー等で実用化され，さらに量子コンピューターや無損失送電・電力貯蔵等などの実用化へ向けた研究・技術開発が進んでいる「超伝導」に代表される特異な電子状態がもたらす電子物性に関して「高圧力」技術を使った研究を進めています．",
+    "en": "Advances in electronic devices and a sustainable society require research on materials ranging from insulators to semiconductors and conductors. We use high-pressure techniques to study unusual electronic states, including superconductivity, which has applications in MRI and magnetic levitation and is being investigated for quantum computing, lossless power transmission and energy storage."
+  }
+}

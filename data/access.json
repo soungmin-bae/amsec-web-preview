@@ -1,0 +1,32 @@
+[
+  {
+    "label": {
+      "ja": "所在地",
+      "en": "Address"
+    },
+    "value": {
+      "ja": "〒801-1193 岐阜県岐阜市柳戸1番1号",
+      "en": "1-1 Yanagido, Gifu 801-1193, Japan"
+    }
+  },
+  {
+    "label": {
+      "ja": "教員居室",
+      "en": "Faculty offices"
+    },
+    "value": {
+      "ja": "佐々木 重雄（工学部A棟607室）<br>坂田 雅文（工学部A棟611室）<br>助教室（工学部E棟408室）",
+      "en": "Shigeo Sasaki — Engineering Building A, Room 607<br>Masafumi Sakata — Engineering Building A, Room 611<br>Assistant professor office — Engineering Building E, Room 408"
+    }
+  },
+  {
+    "label": {
+      "ja": "実験室",
+      "en": "Laboratories"
+    },
+    "value": {
+      "ja": "工学部A棟609室<br>工学部E棟612室，613室，614室，615室，E623室",
+      "en": "Engineering Building A, Room 609<br>Engineering Building E, Rooms 612, 613, 614, 615 and E623"
+    }
+  }
+]

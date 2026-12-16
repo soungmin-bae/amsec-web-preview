@@ -1,0 +1,55 @@
+{
+  "name": {
+    "ja": "佐々木・坂田・ベ研究室",
+    "en": "Sasaki–Sakata–Bae Laboratory"
+  },
+  "affiliation": {
+    "ja": "岐阜大学 工学部 電気電子・情報工学科 電気電子コース",
+    "en": "Faculty of Engineering, Gifu University, Department of Electrical, Electronic and Computer Engineering, Electrical and Electronic Course"
+  },
+  "amsec": "Advanced Materials Science and Technology at Extreme Conditions",
+  "pages": [
+    {
+      "slug": "index",
+      "title": {
+        "ja": "ホーム",
+        "en": "Home"
+      }
+    },
+    {
+      "slug": "research",
+      "title": {
+        "ja": "研究内容",
+        "en": "Research"
+      }
+    },
+    {
+      "slug": "equipment",
+      "title": {
+        "ja": "実験装置",
+        "en": "Equipment"
+      }
+    },
+    {
+      "slug": "staff",
+      "title": {
+        "ja": "教員",
+        "en": "Faculty Members"
+      }
+    },
+    {
+      "slug": "publications",
+      "title": {
+        "ja": "研究業績",
+        "en": "Publications"
+      }
+    },
+    {
+      "slug": "access",
+      "title": {
+        "ja": "アクセス",
+        "en": "Access"
+      }
+    }
+  ]
+}

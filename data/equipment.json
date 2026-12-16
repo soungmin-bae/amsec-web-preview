@@ -1,0 +1,138 @@
+[
+  {
+    "title": {
+      "ja": "高圧発生装置 ダイヤモンド・アンビル・セル（DAC）",
+      "en": "Diamond anvil cell (DAC)"
+    },
+    "description": {
+      "ja": "キュレット面（アンビルの先端面）を向かい合わせにした2つのダイヤモンドアンビルの間に試料を挟み，力を加えることで高圧力を印加できる装置．小型の装置ですが，高圧発生装置の中で最も高い静的圧力（100 GPa以上）を発生することが出来ます．測定に合わせて様々な形状・材質のセルがあります．",
+      "en": "A sample is compressed between the opposing culets of two diamond anvils. This compact apparatus can generate very high static pressures (over 100 GPa). Different cell shapes and materials are used depending on the measurement."
+    },
+    "image": "DAC_thumb.png",
+    "full_image": "DAC.png",
+    "caption": {
+      "ja": "左上：分光・X線回折用．右下：低温・磁場下測定用の銅ベリリウム合金製セル．",
+      "en": "Upper left: spectroscopy and X-ray diffraction. Lower right: copper–beryllium alloy cell for low-temperature and magnetic-field measurements."
+    }
+  },
+  {
+    "title": {
+      "ja": "DACを用いた電気抵抗測定",
+      "en": "Electrical resistance measurements using a DAC"
+    },
+    "description": {
+      "ja": "ダイヤモンドが電磁波に対する高い透過性を持つことから，一般的にDACは分光測定に広く用いられていますが，当研究室はDACを使った電気抵抗測定の技術を持っており，DACが発生可能な超高圧力下における物質の導電性を調べることができます．",
+      "en": "The optical transparency of diamond makes DACs widely useful for spectroscopy. Our laboratory also performs electrical resistance measurements using DACs, investigating electrical conductivity at ultrahigh pressures."
+    },
+    "image": "Resistance_DAC_thumb.png",
+    "full_image": "Resistance_DAC.png",
+    "caption": {
+      "ja": "中心の試料に金電極が接触し，4端子法で測定します．",
+      "en": "Gold electrodes contact the central sample for four-terminal measurements."
+    }
+  },
+  {
+    "title": {
+      "ja": "紫外レーザー加工装置",
+      "en": "Ultraviolet laser machining system"
+    },
+    "description": {
+      "ja": "DACを用いた電気抵抗測定に使用する絶縁体ガスケットの成形に主に使います．波長は349 nmです．近紫外光に相当する波長で，金属の加工も可能です．対物レンズの下にある電動ステージ上に対象物を設置します．",
+      "en": "Mainly used to shape insulating gaskets for DAC electrical resistance measurements. The 349 nm near-ultraviolet laser can also machine metals. Samples are mounted on a motorized stage below the objective lens."
+    },
+    "image": "UV laser system.jpg",
+    "full_image": null,
+    "caption": null
+  },
+  {
+    "title": {
+      "ja": "GM (Gifford–McMahon) 冷凍機",
+      "en": "Gifford–McMahon (GM) cryocooler"
+    },
+    "description": {
+      "ja": "電気抵抗測定の際の試料の冷却や，水素などを冷却液化してDACに封入できる．11 Kまで冷却できます．低温下でDACを開閉できるようにギアボックスがついています．試料からの配線をロックインアンプやマルチメーターに繋ぎ，電気抵抗を測定します．",
+      "en": "Used to cool samples for electrical resistance measurements and to liquefy gases such as hydrogen for loading into a DAC. Cooling to 11 K is possible. A gearbox enables DAC operation at low temperature. Electrical resistance is measured using lock-in amplifiers and multimeters."
+    },
+    "image": "GM freezer.jpg",
+    "full_image": null,
+    "caption": null
+  },
+  {
+    "title": {
+      "ja": "ラマン分光装置",
+      "en": "Raman spectrometer"
+    },
+    "description": {
+      "ja": "日本分光製 NR-1800．励起光：Nd:YVO₄固体レーザー（波長：532 nm）．DAC内の微小な試料のラマン散乱測定ができます．ラマン散乱光から物質の結晶格子や原子・分子の状態，化学結合，結晶格子の対称性に関する情報を得ることができます．",
+      "en": "JASCO NR-1800; Nd:YVO₄ solid-state laser excitation (532 nm). Measures Raman scattering from microscopic DAC samples, providing information about crystal lattices, atomic and molecular states, chemical bonds and crystal symmetry."
+    },
+    "image": "NR-1800.jpg",
+    "full_image": null,
+    "caption": null
+  },
+  {
+    "title": {
+      "ja": "ブリュアン分光装置",
+      "en": "Brillouin spectrometer"
+    },
+    "description": {
+      "ja": "ブリュアン散乱は光の音波による非弾性散乱です．透明物質中を伝搬する音波（音響フォノン）によって単色光が周波数変調を受けます．スペクトルに現れる非弾性散乱光とレイリー散乱光の周波数の差をブリュアン周波数シフトといいます．",
+      "en": "Brillouin scattering is the inelastic scattering of light by acoustic waves. Acoustic phonons in a transparent material modulate the frequency of incident monochromatic light. The difference between the inelastic and Rayleigh scattering frequencies is the Brillouin frequency shift."
+    },
+    "image": "Brillouin scattering.jpg",
+    "full_image": null,
+    "caption": null
+  },
+  {
+    "title": {
+      "ja": "放射光施設（学外）でのX線回折実験",
+      "en": "X-ray diffraction at external synchrotron facilities"
+    },
+    "description": {
+      "ja": "DAC内の試料は非常に小さい（ミクロンサイズ）ので，X線回折実験は学外の放射光施設を使用します．当研究室は以下のビームラインを主に使っています．<ul><li>大型放射光施設 SPring-8 BL10XU</li><li>あいちシンクロトロン光センター BL2S1（名大ビームライン）</li></ul>",
+      "en": "Because samples in DACs are micrometer-sized, X-ray diffraction experiments are performed at external synchrotron facilities, principally:<ul><li>SPring-8 BL10XU</li><li>Aichi Synchrotron Radiation Center BL2S1 (Nagoya University beamline)</li></ul>"
+    },
+    "image": null,
+    "full_image": null,
+    "caption": null
+  },
+  {
+    "title": {
+      "ja": "粉末X線回折装置（学内共同利用）",
+      "en": "Powder X-ray diffraction (shared university facility)"
+    },
+    "description": {
+      "ja": "岐阜大学内にある装置を使って，常圧下試料の粉末X線回折実験を行っています．測定法は主に「集中法」です．装置：Rigaku SmartLab．",
+      "en": "Ambient-pressure powder X-ray diffraction is performed with a shared Rigaku SmartLab instrument at Gifu University, primarily using focusing geometry."
+    },
+    "image": null,
+    "full_image": null,
+    "caption": null
+  },
+  {
+    "title": {
+      "ja": "赤外－可視－紫外レーザー",
+      "en": "Infrared–visible–ultraviolet laser"
+    },
+    "description": {
+      "ja": "Spectra Physics製 Quanta-Ray．1064 nm，532 nm，266 nm．",
+      "en": "Spectra Physics Quanta-Ray: 1064 nm, 532 nm and 266 nm."
+    },
+    "image": "Quanta-ray.jpg",
+    "full_image": null,
+    "caption": null
+  },
+  {
+    "title": {
+      "ja": "各種電気特性測定機器",
+      "en": "Electrical characterization instruments"
+    },
+    "description": {
+      "ja": "マルチメーターなどの各種電気特性測定機器．",
+      "en": "Multimeters and other instruments for electrical characterization."
+    },
+    "image": "Multimeter.jpg",
+    "full_image": null,
+    "caption": null
+  }
+]

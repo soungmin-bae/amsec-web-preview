@@ -1,0 +1,68 @@
+[
+  {
+    "name": {
+      "ja": "佐々木 重雄",
+      "en": "Shigeo Sasaki"
+    },
+    "role": {
+      "ja": "教授",
+      "en": "Professor"
+    },
+    "description": {
+      "ja": "1987年より，岐阜大学工学部に勤務．超高圧ラマン・ブリュアン散乱測定法を用いて極限状態下における分子性物質の物性研究に従事．",
+      "en": "At the Faculty of Engineering, Gifu University since 1987. Researches physical properties of molecular materials under extreme conditions using ultrahigh-pressure Raman and Brillouin scattering."
+    },
+    "societies": {
+      "ja": "加入学会：日本物理学会，日本高圧力学会，応用物理学会，日本生物物理学会．",
+      "en": "Societies: Physical Society of Japan, Japan Society of High Pressure Science and Technology, Japan Society of Applied Physics, and Biophysical Society of Japan."
+    },
+    "image": "sasaki.jpg",
+    "researchmap": null,
+    "links": {}
+  },
+  {
+    "name": {
+      "ja": "坂田 雅文",
+      "en": "Masafumi Sakata"
+    },
+    "role": {
+      "ja": "准教授",
+      "en": "Associate Professor"
+    },
+    "description": {
+      "ja": "2000年より現職．ダイヤモンド・アンビル・セルを用いた高圧力下電気抵抗測定や粉末X線回折測定などにより，超伝導などの電子物性と結晶構造や電子状態の関係に関する研究を進めている．",
+      "en": "In his current position since 2000. Investigates the relationship between electronic properties such as superconductivity, crystal structure and electronic states using high-pressure electrical resistance and powder X-ray diffraction measurements with diamond anvil cells."
+    },
+    "societies": {
+      "ja": "加入学会：日本物理学会，日本高圧力学会，日本化学会，分子化学会．",
+      "en": "Societies: Physical Society of Japan, Japan Society of High Pressure Science and Technology, Chemical Society of Japan, and Japan Society for Molecular Science."
+    },
+    "image": "sakata.jpg",
+    "researchmap": "https://researchmap.jp/ms2255",
+    "links": {}
+  },
+  {
+    "name": {
+      "ja": "裵 星旻（ベ ソンミン）",
+      "en": "Soungmin Bae"
+    },
+    "role": {
+      "ja": "助教",
+      "en": "Assistant Professor"
+    },
+    "description": {
+      "ja": "密度汎関数理論に基づく第一原理計算や原子スケールシミュレーションを用いて，半導体や酸化物などの欠陥・ポーラロン物性，局在電子状態および格子ダイナミクスに関する研究を進めている．",
+      "en": "Investigates defect and polaron physics, localized electronic states, and lattice dynamics in semiconductors and oxides using density functional theory and atomistic simulations."
+    },
+    "societies": {
+      "ja": "",
+      "en": ""
+    },
+    "image": "bae.webp",
+    "researchmap": "https://researchmap.jp/soungminbae",
+    "links": {
+      "ORCID": "https://orcid.org/0000-0001-9922-444X",
+      "Google Scholar": "https://scholar.google.com/citations?user=RKXiXSAAAAAJ"
+    }
+  }
+]

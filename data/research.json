@@ -1,0 +1,81 @@
+{
+  "overview": {
+    "ja": "高圧力を加えることで物質の性質は変化します．例えば，常圧では絶縁体であっても高圧力下では金属や超伝導体に変わることがあります．さらに，100 GPaを超えるような超高圧力下において室温に近い転移温度を持つ超伝導体（高密度水素化物超伝導体）が見つかっています．当研究室では高圧力下における新奇電子物性の発現を目指すとともに，物性発現の起源を明らかにするために高圧力下の物質の構造を調べています．",
+    "en": "Pressure can change material properties. Even insulating materials at ambient pressure may become metallic or superconducting under high pressure. High-density hydride superconductors with transition temperatures approaching room temperature have been reported at pressures exceeding 100 GPa. We explore novel electronic properties under high pressure and investigate the structural origins of those properties."
+  },
+  "computational_detail": {
+    "ja": "さらに，フォノン，格子揺らぎ，非調和性を取り入れた有限温度の欠陥・ポーラロン物性，Raman分光やコヒーレントフォノン，超高速分光と第一原理計算の連携を通じた計算分光学にも取り組んでいます．",
+    "en": "We also investigate finite-temperature defect and polaron physics incorporating phonons, lattice fluctuations and anharmonicity, and connect first-principles calculations with Raman spectroscopy, coherent phonons and ultrafast spectroscopy."
+  },
+  "topics": [
+    {
+      "title": {
+        "ja": "分子性水素化物－水素化合物の高圧合成と構造に関する研究",
+        "en": "High-pressure synthesis and structure of molecular hydride–hydrogen compounds"
+      },
+      "description": {
+        "ja": "新しい高密度水素化物の合成を目指して，非金属元素の水素化物（分子性水素化物）に着目した研究を進めています．最近は分子性水素化物と水素の混合物から，高圧力下で分子性水素化物－水素化合物を合成し，その結晶構造を粉末X線回折実験により，明らかにしています．また，高圧ラマン散乱分光測定により，化合物中の分子性水素化物の状態を調べています．この分子性水素化物－水素化合物に超高圧力を加えることで，新奇高密度水素化物（超伝導体）の合成を目指しています．",
+        "en": "We study molecular hydrides of nonmetallic elements to synthesize novel high-density hydrides. Molecular hydride–hydrogen compounds are synthesized under high pressure and their crystal structures are investigated by powder X-ray diffraction. High-pressure Raman spectroscopy reveals the state of the molecular hydrides within these compounds. By applying ultrahigh pressure, we aim to synthesize new high-density hydride superconductors."
+      },
+      "image": "research_01.png",
+      "caption": {
+        "ja": "臭化水素－水素化合物の構造（VESTAで描画，J. Appl. Cryst. 44, 1272 (2011)）",
+        "en": "Structure of a hydrogen bromide–hydrogen compound (rendered with VESTA; J. Appl. Cryst. 44, 1272 (2011))."
+      },
+      "card_title": {
+        "ja": "高圧合成・水素化物",
+        "en": "High-pressure synthesis and hydrides"
+      },
+      "card_description": {
+        "ja": "新奇高密度水素化物の合成と結晶構造解析．",
+        "en": "Synthesis and crystallographic analysis of novel high-density hydrides."
+      }
+    },
+    {
+      "title": {
+        "ja": "金属硫化物の高圧力下における導電性と構造に関する研究",
+        "en": "Conductivity and structure of metal sulfides under high pressure"
+      },
+      "description": {
+        "ja": "金属硫化物の中でも2次元的な電子構造を持つ物質に着目し，その高圧力下における導電性について調べています．特に，高圧力下における超伝導の可能性について調べています．現在対象としているのは，遷移金属元素の硫化物です．これらの硫化物の中には，常圧下とは異なる結晶構造へ変化し，その結果，導電性が変化する物質があります．",
+        "en": "We investigate conductivity under high pressure in metal sulfides with two-dimensional electronic structures, particularly the possibility of superconductivity. Our current focus is transition-metal sulfides, some of which undergo structural changes at high pressure accompanied by changes in conductivity."
+      },
+      "image": "research_02.png",
+      "caption": {
+        "ja": "硫化銅(II)の結晶構造（VESTAで描画，J. Appl. Cryst. 44, 1272 (2011)）",
+        "en": "Crystal structure of copper(II) sulfide (rendered with VESTA; J. Appl. Cryst. 44, 1272 (2011))."
+      },
+      "card_title": {
+        "ja": "高圧電子物性・超伝導",
+        "en": "Electronic properties and superconductivity"
+      },
+      "card_description": {
+        "ja": "遷移金属硫化物の導電性と構造変化，超伝導の探索．",
+        "en": "Conductivity, structural changes and superconductivity in transition-metal sulfides."
+      }
+    },
+    {
+      "title": {
+        "ja": "第一原理計算による電子材料の設計と物性解明",
+        "en": "Electronic materials design and physical properties from first principles"
+      },
+      "description": {
+        "ja": "密度汎関数理論（DFT）に基づく第一原理計算や原子スケールシミュレーションを用いて，新規電子材料の探索と物性発現機構の解明を進めています．MXene系電子化物などの結晶構造や電子状態，エネルギー安定性を調べるとともに，半導体・酸化物中の欠陥やポーラロン，局在電子状態に関する研究を行っています．特に，自己相互作用誤差に起因する局在・非局在の記述の問題に着目し，自己相互作用補正や軌道占有制御を用いた局在・準安定状態の解析に取り組んでいます．",
+        "en": "Using density functional theory and atomistic simulations, we explore new electronic materials and the origins of their physical properties. We investigate crystal structures, electronic states and energetic stability in materials such as MXene electrides, as well as defects, polarons and localized electronic states in semiconductors and oxides. Our work addresses localization and delocalization affected by self-interaction errors, using self-interaction corrections and orbital occupation control to explore localized and metastable states."
+      },
+      "image": "bae-mxene-electride.png",
+      "caption": {
+        "ja": "MXene系電子化物の結晶構造とエネルギー（S. Bae et al., Adv. Funct. Mater. 31, 2100009 (2021)）",
+        "en": "Crystal structures and energies of MXene electrides (S. Bae et al., Adv. Funct. Mater. 31, 2100009 (2021))."
+      },
+      "card_title": {
+        "ja": "計算材料科学・欠陥物性",
+        "en": "Computational materials and defects"
+      },
+      "card_description": {
+        "ja": "第一原理計算による新規電子材料の設計と欠陥・ポーラロン物性の解明．",
+        "en": "First-principles design of electronic materials and investigation of defect and polaron physics."
+      }
+    }
+  ]
+}
