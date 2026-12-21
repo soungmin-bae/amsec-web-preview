@@ -70,3 +70,15 @@ html[lang=ja] .hero h1{font-size:clamp(2rem,3.5vw,2.8rem);line-break:strict;word
  .header-controls{grid-column:1;grid-row:3;width:100%;justify-content:space-between;padding:0 0 4px}
  .identity-header .nav{grid-column:1;grid-row:4}
 }
+
+/* Reviewed header: explicit group and acronym, balanced artwork without offsets. */
+.affiliation-group{display:block;font-size:.86rem;font-weight:550;line-height:1.55;color:#485057}
+.lab-symbol{transform:none;object-fit:contain;align-self:center;justify-self:center}
+.lab-expansion{font-size:.8rem;line-height:1.55}
+.news-row a{color:inherit;text-decoration:none}.news-row a:hover{text-decoration:underline;color:var(--orange)}
+.campus-layout{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,1fr);gap:26px;margin:24px 0;align-items:center}
+.campus-detail{display:block;width:100%;max-height:470px;background:#f9f8f3;border:1px solid var(--line);border-radius:8px}
+.map-locations{display:grid;gap:16px;min-width:0}.map-location{padding:18px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.map-location h3{font-size:1rem;margin-bottom:12px;line-height:1.7}.map-location p{font-size:.9rem}.map-key{display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;border-radius:50%;color:#fff;margin-right:8px;font-weight:750}
+.campus-overview{margin:22px 0}.campus-overview summary{cursor:pointer;color:var(--orange);font-weight:650}.campus-overview figure{margin:16px 0}.map-source{font-size:.8rem;margin-top:16px}
+@media(max-width:720px){.campus-layout{grid-template-columns:1fr;gap:16px}.affiliation-group{font-size:.85rem}.lab-expansion{font-size:.75rem}.campus-detail{max-height:360px}}

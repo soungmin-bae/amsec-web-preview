@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-01",
+    "title": {
+      "ja": "裵 星旻（ベ ソンミン）が助教に着任しました．",
+      "en": "Soungmin Bae joined the laboratory as Assistant Professor."
+    },
+    "source": "https://www.gifu-u.ac.jp/about/information/teaching/results.html",
+    "editorial_source": "Owner-supplied appointment date in homepage-correction-02.png (2026-12-21); university directory corroborates affiliation, not start date."
+  },
+  {
+    "date": "2026-11-18",
+    "title": {
+      "ja": "第67回高圧討論会に参加しました（11月18日～20日）．",
+      "en": "We participated in the 67th High Pressure Conference of Japan (18–20 November)."
+    },
+    "source": "https://highpressure.jp/new/67forum/",
+    "editorial_source": "Participation supplied by owner in homepage-correction-02.png; official event site confirms dates and title."
+  },
+  {
     "date": "2026-04-07",
     "title": {
       "ja": "岐阜大学　入学式",

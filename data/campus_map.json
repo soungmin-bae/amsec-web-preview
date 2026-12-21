@@ -1,0 +1,47 @@
+{
+  "source": "https://www.gifu-u.ac.jp/campus_map/",
+  "image_source": "https://www.gifu-u.ac.jp/campus_map/campus_map_202401_2.png",
+  "building_source": "https://www.eng.gifu-u.ac.jp/file/r7oc_pamphlet.pdf",
+  "image": "gifu-campus-official.png",
+  "width": 1794,
+  "height": 737,
+  "detail_viewbox": "820 140 270 230",
+  "intro": {
+    "ja": "工学部A棟とE棟の位置を示しています．裵教員の居室はE棟4階408室です．",
+    "en": "The markers identify Engineering Buildings A and E. Soungmin Bae’s office is on the 4th floor of Building E, Room 408."
+  },
+  "note": {
+    "ja": "大学公式キャンパスマップに研究室の案内を重ねています．印は建物の位置を示し，室内の位置を示すものではありません．",
+    "en": "Laboratory location markers are overlaid on the official university campus map. They identify the buildings, not the exact position of a room within a building."
+  },
+  "buildings": [
+    {
+      "id": "A",
+      "x": 938,
+      "y": 289,
+      "color": "#b84a08",
+      "title": {
+        "ja": "工学部A棟 · 6階",
+        "en": "Engineering Building A · 6th floor"
+      },
+      "details": {
+        "ja": "佐々木 重雄：607室／坂田 雅文：611室\n実験室：609室",
+        "en": "Shigeo Sasaki: Room 607 / Masafumi Sakata: Room 611\nLaboratory: Room 609"
+      }
+    },
+    {
+      "id": "E",
+      "x": 1008,
+      "y": 230,
+      "color": "#146747",
+      "title": {
+        "ja": "裵 星旻（ベ ソンミン）教員室",
+        "en": "Soungmin Bae’s office"
+      },
+      "details": {
+        "ja": "工学部E棟 · 4階 · 408室\n実験室：E棟6階 612・613・614・615・616室",
+        "en": "Engineering Building E · 4th floor · Room 408\nLaboratories: Building E, 6th floor, Rooms 612–616"
+      }
+    }
+  ]
+}

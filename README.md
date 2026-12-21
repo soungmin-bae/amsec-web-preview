@@ -22,6 +22,7 @@ Open http://localhost:8000/ . The Japanese pages are in the root; English pages 
 | data/home.json | Home-page introduction |
 | data/site.json | Lab names, site affiliation and navigation labels |
 | data/access.json | Address, office and laboratory information |
+| data/campus_map.json | Official map source, building markers and paired office/lab labels |
 | assets/style.css | Shared visual design and responsive header |
 | assets/app.js | Mobile navigation |
 | assets/images/ | Original photographs, figures and official logo |
@@ -84,3 +85,11 @@ Actions → Deploy AMSEC preview → Run workflow로 수동 배포할 수도 있
 사용자 요청으로 연구업적 페이지 전체와 메뉴 항목을 일본어·영어 모두 삭제했다.
 교원 소개에 있는 researchmap·ORCID·Google Scholar 링크는 유지한다.
 우편번호는 공식 안내에 맞게 접근 안내와 모든 페이지 하단에서 501-1193을 사용한다.
+
+## 2026-12-21 검토 수정
+
+헤더의 강좌명과 새 로고, 공지 2건, Personal Homepage 링크, 전화번호 삭제 및 실험실 616호를 반영했다.
+Personal Homepage는 사용자가 추후 만들 예정인 주소로, 현재 404임을 안내한 뒤 사용자 지시대로 연결했다.
+지도는 공식 캠퍼스 이미지 원본에 HTML/SVG로 건물 표식을 겹쳐 표시한다. `data/campus_map.json`에서
+A/E 건물 표식과 양 언어 안내를 관리하며, E408 교원실(4층)과 E동 실험실(6층)을 혼동하지 않는다.
+공식 원본과 공학부 배치도 출처는 `docs/SOURCES.md`에 기록했다. 과거 map.png/map_thumb.png는 보관만 하며 페이지에서는 사용하지 않는다.

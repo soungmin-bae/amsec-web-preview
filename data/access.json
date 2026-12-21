@@ -21,22 +21,12 @@
   },
   {
     "label": {
-      "ja": "電話（内線）",
-      "en": "Telephone (extensions)"
-    },
-    "value": {
-      "ja": "佐々木 重雄 — 内線 2679<br>坂田 雅文 — 内線 2676<br>裵 星旻（ベ ソンミン） — 内線 2677",
-      "en": "Shigeo Sasaki — Ext. 2679<br>Masafumi Sakata — Ext. 2676<br>Soungmin Bae — Ext. 2677"
-    }
-  },
-  {
-    "label": {
       "ja": "実験室",
       "en": "Laboratories"
     },
     "value": {
-      "ja": "工学部A棟609室<br>工学部E棟612室，613室，614室，615室，E623室",
-      "en": "Engineering Building A, Room 609<br>Engineering Building E, Rooms 612, 613, 614, 615 and E623"
+      "ja": "工学部A棟609室<br>工学部E棟612室，613室，614室，615室，616室",
+      "en": "Engineering Building A, Room 609<br>Engineering Building E, Rooms 612, 613, 614, 615 and 616"
     }
   }
 ]

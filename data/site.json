@@ -4,8 +4,8 @@
     "en": "Sasaki–Sakata–Bae Laboratory"
   },
   "affiliation": {
-    "ja": "岐阜大学 工学部 電気電子・情報工学科 電気電子コース",
-    "en": "Faculty of Engineering, Gifu University, Department of Electrical, Electronic and Computer Engineering, Electrical and Electronic Course"
+    "ja": "岐阜大学 工学部 電気電子・情報工学科 電気電子コース 凝縮電子物性講座",
+    "en": "Faculty of Engineering, Gifu University, Department of Electrical, Electronic and Computer Engineering, Electrical and Electronic Course, Condensed Matter Electronic Properties Group"
   },
   "amsec": "Advanced Materials Science and Technology at Extreme Conditions (AMSEC)",
   "pages": [
@@ -44,5 +44,9 @@
         "en": "Access"
       }
     }
-  ]
+  ],
+  "group": {
+    "ja": "凝縮電子物性講座",
+    "en": "Condensed Matter Electronic Properties Group"
+  }
 }
