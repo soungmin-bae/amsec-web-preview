@@ -38,13 +38,6 @@
       }
     },
     {
-      "slug": "publications",
-      "title": {
-        "ja": "研究業績",
-        "en": "Publications"
-      }
-    },
-    {
       "slug": "access",
       "title": {
         "ja": "アクセス",

@@ -37,7 +37,7 @@ def layout(page,body,l):
     root='../' if l else ''
     nav=''.join(f'<a href="{p}.html" class="{"active" if p==page else ""}"'+(' aria-current="page"' if p==page else '')+f'>{(JP if l==0 else EN)[i]}</a>' for i,p in enumerate(PAGES))
     lang=f'<a href="{root}{page}.html" class="{"active" if not l else ""}" hreflang="ja">JP</a><span>/</span><a href="{root}en/{page}.html" class="{"active" if l else ""}" hreflang="en">EN</a>'
-    return f'''<!doctype html><html lang="{"en" if l else "ja"}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{(JP if not l else EN)[PAGES.index(page)]} | {NAME[l]} — AMSEC</title><meta name="description" content="{NAME[l]} — {AMSEC}"><link rel="stylesheet" href="{root}assets/style.css?v={STYLE_VERSION}"></head><body><a class="skip" href="#main">{"Skip to content" if l else "本文へスキップ"}</a><header class="mast"><div class="wrap head identity-header"><a class="university-mark" href="https://www.gifu-u.ac.jp/{"en/" if l else ""}" aria-label="{"Gifu University official website" if l else "岐阜大学公式サイト"}"><img src="{root}assets/images/tokai-gifu-logo.jpg" alt="東海国立大学機構 / 岐阜大学" width="711" height="165"></a><div class="lab-identity"><a class="affiliation-link" href="https://www.eng.gifu-u.ac.jp/denkidenshi/"><span class="affiliation-line">{B("工学部","Faculty of Engineering")[l]}</span><span class="affiliation-dept">{B("電気電子・情報工学科","Department of Electrical, Electronic and Computer Engineering")[l]}</span><span class="affiliation-course">{B("電気電子コース","Electrical and Electronic Course")[l]}</span></a><img class="lab-symbol" src="{root}assets/images/diamond-anvil.png" alt="{B("ダイヤモンドアンビルの模式図","Diamond anvil schematic")[l]}" width="765" height="765"><a class="lab-name" href="index.html">{NAME[l]} <span class="lab-amsec">AMSEC</span><span class="lab-expansion">{escape(AMSEC.removesuffix(" (AMSEC)"))}</span></a></div><div class="header-controls"><div class="language">{lang}</div><button class="menu" aria-expanded="false" aria-controls="navigation">{"Menu" if l else "メニュー"}</button></div><nav id="navigation" class="nav" aria-label="{"Main navigation" if l else "メインナビゲーション"}">{nav}</nav></div></header><main id="main">{body}</main><footer class="foot"><div class="wrap"><div><strong>{NAME[l]}</strong><br>{UNI[l]}<br>{'1-1 Yanagido, Gifu 801-1193, Japan' if l else '〒801-1193 岐阜県岐阜市柳戸1番1号'}</div><div><a href="access.html">{EN[-1] if l else JP[-1]}</a><br>© 2026 Sasaki–Sakata–Bae Laboratory, Gifu University</div></div></footer><script src="{root}assets/app.js" defer></script></body></html>'''
+    return f'''<!doctype html><html lang="{"en" if l else "ja"}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{(JP if not l else EN)[PAGES.index(page)]} | {NAME[l]} — AMSEC</title><meta name="description" content="{NAME[l]} — {AMSEC}"><link rel="stylesheet" href="{root}assets/style.css?v={STYLE_VERSION}"></head><body><a class="skip" href="#main">{"Skip to content" if l else "本文へスキップ"}</a><header class="mast"><div class="wrap head identity-header"><a class="university-mark" href="https://www.gifu-u.ac.jp/{"en/" if l else ""}" aria-label="{"Gifu University official website" if l else "岐阜大学公式サイト"}"><img src="{root}assets/images/tokai-gifu-logo.jpg" alt="東海国立大学機構 / 岐阜大学" width="711" height="165"></a><div class="lab-identity"><a class="affiliation-link" href="https://www.eng.gifu-u.ac.jp/denkidenshi/"><span class="affiliation-line">{B("工学部","Faculty of Engineering")[l]}</span><span class="affiliation-dept">{B("電気電子・情報工学科","Department of Electrical, Electronic and Computer Engineering")[l]}</span><span class="affiliation-course">{B("電気電子コース","Electrical and Electronic Course")[l]}</span></a><img class="lab-symbol" src="{root}assets/images/diamond-anvil.png" alt="{B("ダイヤモンドアンビルの模式図","Diamond anvil schematic")[l]}" width="765" height="765"><a class="lab-name" href="index.html">{NAME[l]} <span class="lab-amsec">AMSEC</span><span class="lab-expansion">{escape(AMSEC.removesuffix(" (AMSEC)"))}</span></a></div><div class="header-controls"><div class="language">{lang}</div><button class="menu" aria-expanded="false" aria-controls="navigation">{"Menu" if l else "メニュー"}</button></div><nav id="navigation" class="nav" aria-label="{"Main navigation" if l else "メインナビゲーション"}">{nav}</nav></div></header><main id="main">{body}</main><footer class="foot"><div class="wrap"><div><strong>{NAME[l]}</strong><br>{UNI[l]}<br>{'1-1 Yanagido, Gifu 501-1193, Japan' if l else '〒501-1193 岐阜県岐阜市柳戸1番1号'}</div><div><a href="access.html">{EN[-1] if l else JP[-1]}</a><br>© 2026 Sasaki–Sakata–Bae Laboratory, Gifu University</div></div></footer><script src="{root}assets/app.js" defer></script></body></html>'''
 home_intro=B2(home_data['intro'])
 home_extra=B2(home_data['extra'])
 home_long=B2(home_data['long'])
@@ -79,28 +79,19 @@ def faculty(l):
             body+=f'<div class="profile-links">{links}</div>'
         rows.append(f'<article class="entry faculty">'+im(f,n[l],l)+f'<div>{body}</div></article>')
     return title('staff',l)+f'<div class="wrap main"><div class="entries">{"".join(rows)}</div></div>'
-publication_data=read_data('publications')
-def publications(l):
-    rows=[]
-    for profile in publication_data['profiles']:
-        person=faculty_data[profile['faculty_index']]
-        url=profile['url']+f'?lang={LANGS[l]}'
-        links=f'<a href="{escape(url,quote=True)}">researchmap</a>'
-        links+=''.join(f'<a href="{escape(link["url"],quote=True)}">{escape(link["label"][LANGS[l]])}</a>' for link in profile.get('links',[]))
-        body=f'<p class="role">{escape(person["role"][LANGS[l]])}</p><div class="profile-links">{links}</div>'
-        rows.append(entry(person['name'][LANGS[l]],body,l))
-    intro=paras(escape(publication_data['intro'][LANGS[l]]))
-    return title('publications',l)+f'<div class="wrap main"><div class="intro">{intro}</div><div class="entries">{"".join(rows)}</div></div>'
 def access(l):
     rows=[(B('所属','Affiliation'),UNI[l])]+[(B2(x['label']),x['value'][LANGS[l]]) for x in read_data('access')]
     table='<table class="access-table">'+''.join(f'<tr><th scope="row">{t[l]}</th><td>{b}</td></tr>' for t,b in rows)+'</table>'
     return title('access',l)+f'<div class="wrap main"><div class="intro"><h2>{B("研究室へのアクセス","Laboratory access")[l]}</h2>{table}</div><div class="intro"><h2>{B("岐阜大学 構内図","Gifu University campus map")[l]}</h2><div class="map">{im("map_thumb.png",B("岐阜大学構内図","Original Gifu University campus map")[l],l,"map.png",B("画像をクリックすると拡大できます．","Click the image to open the full-size map.")[l])}</div></div></div>'
-funcs=[home,research_page,equipment,faculty,publications,access]
+funcs={'index':home,'research':research_page,'equipment':equipment,'staff':faculty,'access':access}
 D.mkdir(parents=True,exist_ok=True)
+expected_html={D/(f'en/{slug}.html' if lang=='en' else f'{slug}.html') for lang in LANGS for slug in PAGES}
+for stale in set(D.rglob('*.html'))-expected_html:
+    stale.unlink()
 shutil.copytree(ROOT/'assets',D/'assets',dirs_exist_ok=True)
 (D/'.nojekyll').touch()
 for l in [0,1]:
     out=D/('en' if l else '')
     out.mkdir(parents=True,exist_ok=True)
-    for slug,fn in zip(PAGES,funcs):(out/f'{slug}.html').write_text(layout(slug,fn(l),l),encoding='utf-8')
+    for slug in PAGES:(out/f'{slug}.html').write_text(layout(slug,funcs[slug](l),l),encoding='utf-8')
 print('Generated',len(PAGES)*2,'pages')

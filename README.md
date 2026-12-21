@@ -1,7 +1,7 @@
 # AMSEC — 岐阜大学 佐々木・坂田・ベ研究室
 
 Maintenance-ready handover of the reviewed bilingual static website (2026-12-16).
-This package includes all the website source code, exact image assets, and a fully built copy of the 12 Japanese/English pages. The refactoring was checked against the reviewed site with byte-identical HTML/CSS/JS/image outputs (excluding the new .nojekyll file). This is a public review preview hosted on GitHub Pages; it has not been deployed to the university server.
+This package includes all the website source code, exact image assets, and a fully built copy of the 10 Japanese/English pages. The refactoring was checked against the reviewed site with byte-identical HTML/CSS/JS/image outputs (excluding the new .nojekyll file). This is a public review preview hosted on GitHub Pages; it has not been deployed to the university server.
 
 ## Local preview (Python 3.9+; standard library only)
 
@@ -19,7 +19,6 @@ Open http://localhost:8000/ . The Japanese pages are in the root; English pages 
 | data/faculty.json | Faculty names, positions, descriptions, portraits, links |
 | data/research.json | Research overview, topic text, home cards, image filenames and captions |
 | data/equipment.json | Equipment descriptions, image filenames, full-size photos, captions |
-| data/publications.json | Faculty research-output profile links and verified sources |
 | data/home.json | Home-page introduction |
 | data/site.json | Lab names, site affiliation and navigation labels |
 | data/access.json | Address, office and laboratory information |
@@ -30,7 +29,7 @@ Open http://localhost:8000/ . The Japanese pages are in the root; English pages 
 | dist/ | Generated public website (do not directly edit) |
 
 Each bilingual object contains "ja" and "en". The equipment and access data currently contain limited trusted HTML for formatting; do not insert untrusted markup. News uses ISO YYYY-MM-DD dates and a source field (source retained for editorial verification; not displayed by the existing design).
-Image paths reference assets/images; add original assets there and set the corresponding filename. Adding topics is supported, but check corresponding detail/anchor logic and update renderer/tests as needed. Page structure is fixed to six pages per language; adding a page requires renderer changes.
+Image paths reference assets/images; add original assets there and set the corresponding filename. Adding topics is supported, but check corresponding detail/anchor logic and update renderer/tests as needed. There are five pages per language. Page metadata is in data/site.json and renderers are mapped by slug in build.py; adding a page requires both. Builds remove stale generated HTML for retired pages.
 Run the build from any directory; files are resolved relative to build.py. Rebuild and validate after every edit. For a truly clean build remove only the generated dist/ directory first (assets are copied from assets/).
 
 ## Handover
@@ -59,7 +58,7 @@ Actions → Deploy AMSEC preview → Run workflow로 수동 배포할 수도 있
 최초 배포는 수동 실행으로 수행한다. Pages 설정은 GitHub Actions 방식을 사용한다.
 검증 또는 커밋된 dist/와 재빌드 결과 비교가 실패하면 배포하지 않는다.
 
-내용 변경 후에는 양 언어의 6개 페이지, 언어 전환, 모바일 메뉴, 이미지와 링크를 확인한다.
+내용 변경 후에는 양 언어의 5개 페이지, 언어 전환, 모바일 메뉴, 이미지와 링크를 확인한다.
 잘못 배포한 경우 해당 변경 커밋을 revert하고 재배포한다. `main` 갱신은 공개 미리보기를 갱신하므로
 검토가 필요한 변경은 브랜치와 pull request로 먼저 검토한다.
 
@@ -80,10 +79,8 @@ Actions → Deploy AMSEC preview → Run workflow로 수동 배포할 수도 있
 이 저장소에는 일괄 MIT 라이선스를 부여하지 않는다. 대학 로고, 사진, 연구 그림 및 제3자 자료의
 권리는 각 권리자에게 있으며 원래 출처를 유지한다. 비공개 자료나 인증 정보를 추가하지 않는다.
 
-## 연구업적 링크 운영 (2026-12-16)
+## 연구업적 페이지 삭제 (2026-12-21)
 
-사용자 요청에 따라 연구업적 페이지는 세 교원을 동일한 형식으로 소개하고 각 researchmap으로 연결한다.
-개별 논문 목록은 사이트에 게재하지 않는다. `data/publications.json`에서 안내 문구와 링크·출처를 관리하며,
-`faculty_index`는 `data/faculty.json`의 교원 순서(0부터)를 가리킨다. 교원 순서를 바꾸면 함께 확인한다.
-
-연구업적의 추가 링크는 `data/publications.json` 각 교원의 `links` 배열에서 일본어·영어 label, url, source로 관리한다. 기후대 교원 소개는 별도 업적 데이터베이스로 표기하지 않는다.
+사용자 요청으로 연구업적 페이지 전체와 메뉴 항목을 일본어·영어 모두 삭제했다.
+교원 소개에 있는 researchmap·ORCID·Google Scholar 링크는 유지한다.
+우편번호는 공식 안내에 맞게 접근 안내와 모든 페이지 하단에서 501-1193을 사용한다.

@@ -38,3 +38,7 @@ The owner explicitly requested replacing the header university mark with their s
 ## Faculty telephone extensions (2026-12-16)
 
 The owner supplied the current extensions and requested publication: Shigeo Sasaki 2679, Masafumi Sakata 2676 (from recent email signatures according to the owner), and Soungmin Bae 2677 (owner's own extension). Sasaki's 058-293-2679 also appears in an older official Gifu faculty recruitment notice: https://www.eng.gifu-u.ac.jp/denkidenshi-jyouhou/77796a871480b79625cb07fb44ab1407.pdf . That notice has a 2017 deadline, so it corroborates the number historically; it is not a fresh directory. No public-web corroboration was found for Sakata 2676. Publish the supplied values as extensions only; do not infer complete external telephone numbers.
+
+## Publications removal and postal correction (2026-12-21)
+
+The owner explicitly requested deletion of the entire publications page (JP/EN) and correction of the postal code to 501-1193. This supersedes the earlier publications-page notes. Faculty page links remain unchanged. Postal-code source: https://www.gifu-u.ac.jp/contact/ . The former 801-1193 in the handover was incorrect; access content and shared footers now use 501-1193.
