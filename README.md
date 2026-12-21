@@ -90,6 +90,7 @@ Actions → Deploy AMSEC preview → Run workflow로 수동 배포할 수도 있
 
 헤더의 강좌명과 새 로고, 공지 2건, Personal Homepage 링크, 전화번호 삭제 및 실험실 616호를 반영했다.
 Personal Homepage는 사용자가 추후 만들 예정인 주소로, 현재 404임을 안내한 뒤 사용자 지시대로 연결했다.
-지도는 공식 캠퍼스 이미지 원본에 HTML/SVG로 건물 표식을 겹쳐 표시한다. `data/campus_map.json`에서
-A/E 건물 표식과 양 언어 안내를 관리하며, E408 교원실(4층)과 E동 실험실(6층)을 혼동하지 않는다.
+지도는 공식 캠퍼스 전체 이미지에 기존과 같은 빨강·파랑 말풍선, 화살표와 원을 겹쳐 표시한다. `data/campus_map.json`에서
+말풍선 좌표와 양 언어 문구를 관리하며, E408 교원실(4층)과 E동 실험실(6층)을 구분한다.
+빌드 시 원본 이미지를 내장한 확대용 SVG도 `dist/assets/maps/`에 생성한다. 지도 클릭 시 확대 안내도를 연다.
 공식 원본과 공학부 배치도 출처는 `docs/SOURCES.md`에 기록했다. 과거 map.png/map_thumb.png는 보관만 하며 페이지에서는 사용하지 않는다.

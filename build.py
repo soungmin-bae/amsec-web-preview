@@ -2,6 +2,7 @@ from pathlib import Path
 from html import escape
 import json
 import hashlib
+import base64
 import shutil
 ROOT=Path(__file__).resolve().parent
 D=ROOT/'dist'
@@ -80,15 +81,27 @@ def faculty(l):
             body+=f'<div class="profile-links">{links}</div>'
         rows.append(f'<article class="entry faculty">'+im(f,n[l],l)+f'<div>{body}</div></article>')
     return title('staff',l)+f'<div class="wrap main"><div class="entries">{"".join(rows)}</div></div>'
-def campus_map(l):
+def campus_map_svg(l,standalone=False):
     lang=LANGS[l]
     root='../' if l else ''
     image=f'{root}assets/images/{map_data["image"]}'
-    markers=''.join(f'<g><circle cx="{b["x"]}" cy="{b["y"]}" r="12" fill="{b["color"]}" stroke="white" stroke-width="2"/><text x="{b["x"]}" y="{b["y"]+4}" text-anchor="middle" fill="white" font-size="12" font-weight="700">{b["id"]}</text></g>' for b in map_data['buildings'])
-    svg=f'<svg class="campus-detail" viewBox="{map_data["detail_viewbox"]}" role="img" aria-label="{escape(map_data["intro"][lang],quote=True)}"><image href="{image}" width="{map_data["width"]}" height="{map_data["height"]}"/>{markers}</svg>'
-    cards=''.join(f'<article class="map-location"><h3><span class="map-key" style="background:{b["color"]}">{b["id"]}</span>{escape(b["title"][lang])}</h3>'+paras(*[escape(t) for t in b['details'][lang].splitlines()])+'</article>' for b in map_data['buildings'])
-    overview=im(map_data['image'],B('岐阜大学公式キャンパスマップ','Official Gifu University campus map')[l],l,map_data['image'])
-    return paras(escape(map_data['intro'][lang]))+f'<div class="campus-layout">{svg}<div class="map-locations">{cards}</div></div>'+paras(escape(map_data['note'][lang]))+f'<details class="campus-overview"><summary>{B("キャンパス全体図を開く","Show the full campus map")[l]}</summary>{overview}</details><p class="map-source"><a href="{map_data["source"]}">{B("出典：岐阜大学 公式キャンパスマップ","Source: Gifu University official campus map")[l]}</a> · <a href="{map_data["building_source"]}">{B("工学部公式配置図","Official Engineering building plans")[l]}</a></p>'
+    if standalone:
+        encoded=base64.b64encode((ROOT/'assets/images'/map_data['image']).read_bytes()).decode('ascii')
+        image=f'data:image/png;base64,{encoded}'
+    parts=[]
+    for i,c in enumerate(map_data['callouts']):
+        color=c['color']; x,y,w,h=c['box']; tx,ty=c['target']
+        points=' '.join(f'{px},{py}' for px,py in c['leader'])
+        lines=c['lines'][lang].splitlines()
+        line_height=36
+        top=y+(h-(len(lines)-1)*line_height)/2+10
+        text=''.join(f'<text x="{x+w/2}" y="{top+j*line_height}" text-anchor="middle" fill="#161616" font-size="30" font-weight="600">{escape(t)}</text>' for j,t in enumerate(lines))
+        parts.append(f'<defs><marker id="arrow{i}" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L14,6 L0,12 Z" fill="{color}"/></marker></defs><polyline points="{points}" fill="none" stroke="{color}" stroke-width="6" marker-end="url(#arrow{i})"/><circle cx="{tx}" cy="{ty}" r="16" fill="none" stroke="white" stroke-width="10"/><circle cx="{tx}" cy="{ty}" r="16" fill="none" stroke="{color}" stroke-width="6"/><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="22" fill="white" stroke="{color}" stroke-width="5"/>{text}')
+    return f'<svg xmlns="http://www.w3.org/2000/svg" class="campus-annotated" viewBox="0 0 {map_data["width"]} {map_data["height"]}" role="img" aria-label="{escape(map_data["intro"][lang],quote=True)}" font-family="Noto Sans JP,Arial,sans-serif"><title>{escape(map_data["intro"][lang])}</title><image href="{image}" width="{map_data["width"]}" height="{map_data["height"]}"/>'+''.join(parts)+'</svg>'
+def campus_map(l):
+    root='../' if l else ''
+    link=f'{root}assets/maps/campus-{LANGS[l]}.svg'
+    return paras(escape(map_data['intro'][LANGS[l]]))+f'<a class="campus-map-link" href="{link}" target="_blank" rel="noopener">{campus_map_svg(l)}</a><p class="map-open"><a href="{link}" target="_blank" rel="noopener">{B("案内図を拡大する","Open the annotated map at full size")[l]}</a></p><p class="map-source"><a href="{map_data["source"]}">{B("出典：岐阜大学 公式キャンパスマップ","Source: Gifu University official campus map")[l]}</a></p>'
 def access(l):
     rows=[(B('所属','Affiliation'),UNI[l])]+[(B2(x['label']),x['value'][LANGS[l]]) for x in read_data('access')]
     table='<table class="access-table">'+''.join(f'<tr><th scope="row">{t[l]}</th><td>{b}</td></tr>' for t,b in rows)+'</table>'
@@ -100,6 +113,9 @@ for stale in set(D.rglob('*.html'))-expected_html:
     stale.unlink()
 shutil.copytree(ROOT/'assets',D/'assets',dirs_exist_ok=True)
 (D/'.nojekyll').touch()
+(D/'assets/maps').mkdir(parents=True,exist_ok=True)
+for l in [0,1]:
+    (D/'assets/maps'/f'campus-{LANGS[l]}.svg').write_text(campus_map_svg(l,standalone=True),encoding='utf-8')
 for l in [0,1]:
     out=D/('en' if l else '')
     out.mkdir(parents=True,exist_ok=True)
